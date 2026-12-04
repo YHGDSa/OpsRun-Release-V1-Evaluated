@@ -1,18 +1,53 @@
+<p align="right"><a href="README.zh-CN.md">简体中文</a> · <b>English</b></p>
+
 # OpsRun
 
-一个面向已登记隔离容器应用的故障诊断与受控修复原型。读取状态、日志、HTTP和runbook，提交带证据的结论，独立Oracle验证环境；保留一个精确绑定审批的start_dependency动作。
+An evidence-based diagnostic and controlled repair prototype for a registered, isolated container application. Restricted tools inspect service state, logs, HTTP responses, and runbooks. An independent oracle checks the environment. SQLite binds human approval to a specific repair request.
 
-本轮冻结版本14个正式任务已执行：模型 **12/14**，固定规则基线 **14/14**。分场景原始n/N见结果表；健康失败等原样保留，不以混合总数推断通用正确率。新增115请求，历史106单列，累计 **221**，无未知；本批Agent写0，历史真实审批写1次且verified。
+![OpsRun diagnostic, evidence, approval, and verification flow](docs/assets/flow.svg)
 
-- [Quickstart](docs/QUICKSTART.md)：离线复核、真实诊断/审批职责与历史运行命令。
-- [统一结果表](eval/reports/release-v1/FORMAL_RESULTS.md)、[历史与正式结构化结果](eval/reports/release-v1/unified-results.json)。
-- [正式评测报告](eval/reports/release-v1/FORMAL_REPORT.md)、[两个失败案例](eval/reports/release-v1/FORMAL_FAILURES.md)。
-- [变体与重叠说明](eval/reports/release-v1/VARIANTS.md)、[正式证据索引](eval/reports/release-v1/FORMAL_EVIDENCE_INDEX.json)。
-- [当前交付清单](artifacts/opsrun-release-v1.delivery.json)、[完整本地交付包](artifacts/opsrun-release-v1-evaluated.zip)。
-- [评测时原始冻结源码包](artifacts/opsrun-release-v1-local.zip)：135文件原冻结字节、离线样例和历史任务原件，未覆盖。
+## Recorded evaluation
 
-`opsrun/`负责受限工具、诊断、模型接口与审批；`eval/fixtures/`负责注入及清理，`eval/oracles/`独立检查；`eval/suite.py`共享模型/规则结果格式和评分；`eval/batch.py`使用计划驱动持久请求账户，区分历史、批额度、task_id与run_id，保留未知阻断和禁止重复派发。
+The frozen evaluation on December 4, 2026 completed 14 environment tasks. The model passed **12/14**, and the fixed-rule baseline passed **14/14**. The rule baseline ran after the model in the same environment without a reset. Each mode was scored separately.
 
-LangGraph实际负责编排诊断分支与审批后的dispatch/verify短图；SQLite实际持久化审批、精确请求绑定、消费、intent和回执。**未实现LangGraph原生interrupt/checkpointer流程持久化**；未知外部动作不自动重放，不承诺exactly-once。
+| Scenario | Model | Rule baseline |
+| --- | ---: | ---: |
+| Healthy service | 2/3 | 3/3 |
+| Stopped dependency | 3/3 | 3/3 |
+| Similar symptom with insufficient evidence | 2/3 | 3/3 |
+| Missing runbook | 3/3 | 3/3 |
+| English healthy variant | 1/1 | 1/1 |
+| Chinese similar-symptom variant | 1/1 | 1/1 |
 
-评测只覆盖一个隔离测试应用的四类开发场景及两个有限表述变体，不宣称生产稳定性或通用诊断能力。没有新增Web平台、多租户、任意主机命令或新产品功能。当前目录无可用Git仓库，以工作树SHA256清单、原始源码包和运行证据标识版本。依赖许可说明与vendor许可证随源码保留。
+The batch used 115 model requests, in addition to 106 historical requests. All 221 have recorded responses. This batch dispatched zero agent write actions. One earlier human-approved repair has a verified receipt. [Formal results](eval/reports/release-v1/FORMAL_RESULTS.md) · [Two model failures](eval/reports/release-v1/FORMAL_FAILURES.md)
+
+## Install and run local tests
+
+Local regression used Python 3.11. The evaluated remote environment used Python 3.12.
+
+```bash
+git clone https://github.com/YHGDSa/OpsRun-Release-V1-Evaluated.git
+cd OpsRun-Release-V1-Evaluated
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.lock
+python -B -m unittest discover -s tests -v
+```
+
+On Windows, use `.\.venv\Scripts\python.exe` for the last two commands.
+
+Live diagnosis requires a registered environment, model configuration, and task authorization. The [Quickstart](docs/QUICKSTART.md) documents historical evaluation commands and operator responsibilities. Historical freeze manifests retain their original hashes. To verify an evaluated archive, extract it into a separate directory and run its original verification command there.
+
+## Implementation
+
+| Path | Responsibility |
+| --- | --- |
+| `opsrun/` | Restricted tools, model integration, LangGraph orchestration, SQLite approval and receipts |
+| `eval/fixtures/`, `eval/oracles/` | Fault injection, cleanup, and independent environment checks |
+| `eval/suite.py`, `eval/batch.py` | Shared scoring, request accounting, and persistent dispatch records |
+| `eval/reports/release-v1/` | Results, failure analysis, variants, and evidence index |
+| `artifacts/` | Historical delivery archives and manifests |
+
+## Scope
+
+Evidence covers one isolated application, four development scenarios, and two wording variants. LangGraph orchestrates diagnosis and the short dispatch/verify graph. SQLite stores approval and execution records. Native LangGraph interrupt/checkpointer persistence is still outside the implementation. An unknown external action result requires reconciliation. [Detailed original handover in Chinese](README-DETAILS.zh-CN.md)
