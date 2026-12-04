@@ -1,0 +1,106 @@
+{
+  "host": "siencloud-Jasper-Lake-Client-Platform",
+  "user": "siencloud",
+  "daemon_id": "221fbb7e-ce47-43f3-af6f-862d133dd9ca",
+  "registration_sha256": "58b75842de7b48f7d63053a04a47be345369e5d49269f5a27f0a2c9a92a4e826",
+  "history_calls": 106,
+  "history_sha256": "aa6638433ead2f0ec3b0f3cf80aacc23341b2268a9abe196227d819ab897079b",
+  "protected_files": {
+    "opsrun/cli.py": "4bede2887980dd5e776eea5f996a9c806709a046898647268c8084d71bf95bcf",
+    "opsrun/diagnose.py": "5d8b92dd891558e88dcc79e369ab84bf2667bfbe2b60655f6a7e4b4e55a7dcc4",
+    "opsrun/model_client.py": "80bc4e9a8dd4e852fb7221a61a895cd4b0755f090df998efd6380ebc876b02d2",
+    "opsrun/model_graph.py": "5573f36bfbd10f98fda882c83c2a7041d82e07974978154aa8accd65cb3b4b0a",
+    "opsrun/tools.py": "bba192c4289ddff505c769b5c9f4abe38379d70a3f39be19642bbb96dcc3ed3b",
+    "opsrun/__init__.py": "d1604bf02b1a8dbcdd958ea15d6072ef1f9edf1648b311669e3e4a7612d05f48",
+    "opsrun/vendor/chunking.py": "3b54c7c9f9a7a4c8482ba6a625429814804e588802d4b005fff84f64eb219f35",
+    "opsrun/vendor/LICENSE-DocQA": "d3d25a70963a0b92cd1928d19873ffd423d666e0fca8087dc1fea2c0323f6866",
+    "runbooks/diagnosis.md": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+    "requirements.lock": "254e122e673c5f8b14a4ee1152d8d18606122fdb7d2bef15c112c4d6c7d7dd3d",
+    "config/deepseek-readonly.json": "0191cd11ecf3f87a797a58253ca9e6a5586abc5f4bec5844d4767d2a6ce2a531",
+    "scripts/model_rerun_entry.py": "3ba39277da633ee7cb1d81c993f3908a4389795fa71d62790bc65d6d5b32db06",
+    "scripts/model_rerun_support.py": "72e437c4e6068e4183c4c6f20ca9c3ec6220e542fc7a6dc7ed7c7464b1c8ee0a"
+  },
+  "protected_services": {
+    "agentmemory-agentmemory-1": {
+      "id": "24880a8e1c665bb8eeb09452a961e7137e474d04b665e1c38de5b16bf9c52868",
+      "image": "sha256:852fadb8ace7a69dad48d15ccdc33c912751633b9f52b037ddd286c0813bd131",
+      "running": true,
+      "started": "2026-12-03T11:52:30.254842108Z",
+      "restarts": 0
+    },
+    "big-bear-firefox": {
+      "id": "266574e78e186348145c4f693753e0b1ef3d5d7f177038187658caa3eb8d3299",
+      "image": "sha256:1d224760c3b9e45aac55457d73a174188cc55b34480fc7cdd3e9e13023d7b9a0",
+      "running": false,
+      "started": "2026-11-29T09:23:39.334788423Z",
+      "restarts": 0
+    },
+    "dsh-harness": {
+      "id": "41e0b9105d697274324d00acff69671f1fe8beed04d1d8cb7c8967064e53dbdd",
+      "image": "sha256:77f589ef99036fb1110766b67084015b1796f6b5ce4fcac7aa6ccf550188f3bb",
+      "running": true,
+      "started": "2026-12-03T11:52:30.252652058Z",
+      "restarts": 0
+    }
+  },
+  "inventory": {
+    "containers": "",
+    "networks": "",
+    "port": ""
+  },
+  "disk_free_bytes": 65051267072,
+  "credential_mode": "0600",
+  "versions": {
+    "python": "3.12.3",
+    "packages": {
+      "zstandard": "0.25.0",
+      "langgraph": "0.2.76",
+      "tenacity": "9.2.1",
+      "charset-normalizer": "3.5.3",
+      "xxhash": "4.1.0",
+      "annotated-types": "0.8.0",
+      "certifi": "2026.11.20",
+      "httpcore": "1.0.9",
+      "langgraph-checkpoint": "2.1.2",
+      "httpx2": "2.17.0",
+      "httpcore2": "2.17.0",
+      "requests": "2.34.2",
+      "websockets": "17.4",
+      "typing_extensions": "4.16.0",
+      "anyio": "4.16.0",
+      "httpx": "0.29.0",
+      "langchain-core": "0.3.86",
+      "jsonpointer": "3.12",
+      "packaging": "25.0",
+      "langsmith": "0.16.5",
+      "pip": "24.0",
+      "urllib3": "2.8.0",
+      "orjson": "3.13.0",
+      "langgraph-sdk": "0.1.74",
+      "h11": "0.16.0",
+      "pydantic_core": "2.50.5",
+      "ormsgpack": "1.13.1",
+      "typing-inspection": "0.4.5",
+      "truststore": "0.10.5",
+      "uuid_utils": "0.20.0",
+      "idna": "3.20",
+      "sniffio": "1.3.1",
+      "pydantic": "2.14.4",
+      "requests-toolbelt": "1.0.0",
+      "jsonpatch": "1.48",
+      "pyyaml": "6.0.4",
+      "distro": "1.9.0"
+    }
+  },
+  "base_image": {
+    "id": "sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0",
+    "repo_digests": [
+      "python@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0"
+    ],
+    "os": "linux",
+    "architecture": "amd64"
+  },
+  "docker_version": "29.9.2",
+  "compose_version": "5.6.1",
+  "host_platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+}

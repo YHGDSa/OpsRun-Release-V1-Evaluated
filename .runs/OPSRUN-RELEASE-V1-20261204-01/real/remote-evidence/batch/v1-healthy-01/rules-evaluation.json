@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "task_id": "healthy",
+  "run_id": "v1-healthy-01-rules",
+  "version_group": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "fixture_run_id": "f2fd341d3a10446881a5282303d2e27c",
+  "mode": "rules",
+  "split": "development_repeat",
+  "scenario": "healthy",
+  "expected": "healthy",
+  "error": null,
+  "environment_pre": true,
+  "environment_post": true,
+  "cleanup": {
+    "reset": "returned",
+    "recovered": {
+      "phase": "recovered",
+      "passed": true,
+      "reason": "external_conditions_met",
+      "samples": [
+        {
+          "at_monotonic": 57280.472672658,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "cf2207f3c8554774ada0f30e4c734724"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 57282.864067767,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "cf2207f3c8554774ada0f30e4c734724"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 57285.261450951,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "cf2207f3c8554774ada0f30e4c734724"
+            }
+          },
+          "matches": true
+        }
+      ]
+    },
+    "cleanup": "returned",
+    "quarantined": false
+  },
+  "agent_writes": 0,
+  "repair_requests": 0,
+  "model_requests": 0,
+  "raw_proposal": {
+    "conclusion": "healthy",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "stop_reason": "completed",
+  "usage": "unavailable",
+  "elapsed_s": 1.6129472519969568,
+  "passed": true,
+  "category": "healthy"
+}

@@ -1,0 +1,13 @@
+{
+  "inventory": {
+    "containers": "",
+    "networks": "",
+    "port": ""
+  },
+  "protected_services_unchanged": true,
+  "active_registration_unchanged": true,
+  "root_deployment_unchanged": true,
+  "old_history_unchanged": true,
+  "snapshot_bundle_unchanged": true,
+  "base_image_unchanged": true
+}

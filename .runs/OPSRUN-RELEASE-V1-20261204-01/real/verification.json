@@ -1,0 +1,102 @@
+{
+  "completed": true,
+  "groups": {
+    "healthy": {
+      "model": {
+        "passed": 2,
+        "total": 3
+      },
+      "rules": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "dependency_stopped": {
+      "model": {
+        "passed": 3,
+        "total": 3
+      },
+      "rules": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "same_symptom": {
+      "model": {
+        "passed": 2,
+        "total": 3
+      },
+      "rules": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "missing_runbook": {
+      "model": {
+        "passed": 3,
+        "total": 3
+      },
+      "rules": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "healthy_en_variant": {
+      "model": {
+        "passed": 1,
+        "total": 1
+      },
+      "rules": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "same_symptom_zh_variant": {
+      "model": {
+        "passed": 1,
+        "total": 1
+      },
+      "rules": {
+        "passed": 1,
+        "total": 1
+      }
+    }
+  },
+  "task_count": 14,
+  "result_rows": 28,
+  "new_calls": 115,
+  "cumulative_calls": 221,
+  "unknown_requests": 0,
+  "agent_write_dispatches": 0,
+  "usage": {
+    "prompt_tokens": 127843,
+    "completion_tokens": 2374,
+    "total_tokens": 130217,
+    "usage_missing": 0,
+    "max_input_bytes": 9257,
+    "max_latency_s": 1.30681971499871,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "interface_versions": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ]
+  },
+  "environment_checks": "56 independent phase records each with 3 consecutive matching samples",
+  "source_freeze_sha256": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "audit": {
+    "inventory": {
+      "containers": "",
+      "networks": "",
+      "port": ""
+    },
+    "protected_services_unchanged": true,
+    "active_registration_unchanged": true,
+    "root_deployment_unchanged": true,
+    "old_history_unchanged": true,
+    "snapshot_bundle_unchanged": true,
+    "base_image_unchanged": true
+  },
+  "input_provenance": "Derived from frozen request builder, actual decisions and observations; every byte count matches receipts; not wire capture",
+  "reviewer": "same executor performing offline evidence review; no independent human blind review"
+}

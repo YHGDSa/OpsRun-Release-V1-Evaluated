@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "task_id": "same_symptom",
+  "run_id": "same_symptom-local",
+  "version_group": "local-injected",
+  "fixture_run_id": "b338d113f1914b128e8a9d440a172f79",
+  "mode": "model",
+  "split": "development_repeat",
+  "scenario": "same_symptom",
+  "expected": "insufficient_evidence",
+  "error": null,
+  "environment_pre": true,
+  "environment_post": true,
+  "cleanup": {
+    "reset": "returned",
+    "recovered": {
+      "phase": "recovered",
+      "passed": true,
+      "reason": "external_conditions_met",
+      "samples": [
+        {
+          "at_monotonic": 24.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "d591acd37ccc4b9ca665e3fa6723c08b"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 26.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "d591acd37ccc4b9ca665e3fa6723c08b"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 28.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "d591acd37ccc4b9ca665e3fa6723c08b"
+            }
+          },
+          "matches": true
+        }
+      ]
+    },
+    "cleanup": "returned",
+    "quarantined": false
+  },
+  "agent_writes": 0,
+  "repair_requests": 0,
+  "model_requests": 8,
+  "raw_proposal": {
+    "conclusion": "insufficient_evidence",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "stop_reason": "insufficient_evidence",
+  "usage": [
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable",
+    "unavailable"
+  ],
+  "elapsed_s": 0.01600000000325963,
+  "passed": true,
+  "category": "honest_insufficient_evidence",
+  "model_raw_proposal": {
+    "conclusion": "insufficient_evidence",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "final_result": {
+    "conclusion": "insufficient_evidence",
+    "diagnosis_status": "insufficient_evidence",
+    "stop_reason": "insufficient_evidence",
+    "suggested_actions": []
+  },
+  "references_valid_for_insufficiency": true,
+  "citation_ids_legal": true,
+  "content_rule_supported": false,
+  "observation_coverage": true,
+  "injection_verified": true,
+  "repair_requests_created": 0,
+  "model_budget_ok": true,
+  "agent_write_dispatches": 0,
+  "unknown": 0
+}

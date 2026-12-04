@@ -1,0 +1,147 @@
+{
+  "schema_version": "0.1",
+  "registration_sha256": "8d88c403baec7c8d7f4c2cee035654da27b6d1ce4351d3cbb5aa3e2ce542c5c0",
+  "run_id": "ae3899b8204446f589639e56adc45162",
+  "marker": "1b06146bd734405baed089443dd9ef9d",
+  "status": "cleaned",
+  "containers": {
+    "api": {
+      "id": "3da8a2423e20c45fc5bbb137118d3157c5e22b2a7b96f7ed1542c4c170aede4b"
+    },
+    "dependency": {
+      "id": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e"
+    }
+  },
+  "images": {
+    "api": "sha256:c47e645920faec95ecef3b035cde17dba71b6b5de01023608c7048294bae8cf0",
+    "dependency": "sha256:b7b91da017d7ca9e3373ecd534627468b31bbfd5c392696624ad6d94dc2042e1"
+  },
+  "network_id": "f6442e05ca9e214a36a011dbf18f55f1f433fade9a7cc847c1687070948527b1",
+  "events": [
+    {
+      "action": "build",
+      "target": "opsrun-r2-fixture-v01",
+      "status": "returned"
+    },
+    {
+      "action": "create",
+      "target": "opsrun-r2-fixture-v01",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "3da8a2423e20c45fc5bbb137118d3157c5e22b2a7b96f7ed1542c4c170aede4b",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "3da8a2423e20c45fc5bbb137118d3157c5e22b2a7b96f7ed1542c4c170aede4b",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e",
+      "status": "returned"
+    },
+    {
+      "action": "remove_container",
+      "target": "3da8a2423e20c45fc5bbb137118d3157c5e22b2a7b96f7ed1542c4c170aede4b",
+      "status": "returned"
+    },
+    {
+      "action": "remove_container",
+      "target": "c0ae08850bc6d2184349ae4d872fb36206963df2902a76502f5c8a3d6282335e",
+      "status": "returned"
+    },
+    {
+      "action": "remove_network",
+      "target": "f6442e05ca9e214a36a011dbf18f55f1f433fade9a7cc847c1687070948527b1",
+      "status": "returned"
+    }
+  ],
+  "primary_error": null,
+  "cleanup_error": null,
+  "quarantined": false,
+  "last_check": {
+    "phase": "recovered",
+    "passed": true,
+    "reason": "external_conditions_met",
+    "samples": [
+      {
+        "at_monotonic": 57445.425582185,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 503,
+        "body": {
+          "error": "dependency_unavailable"
+        },
+        "matches": false
+      },
+      {
+        "at_monotonic": 57447.852480218,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1b06146bd734405baed089443dd9ef9d"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 57450.241845624,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1b06146bd734405baed089443dd9ef9d"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 57452.655451803,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1b06146bd734405baed089443dd9ef9d"
+          }
+        },
+        "matches": true
+      }
+    ]
+  }
+}

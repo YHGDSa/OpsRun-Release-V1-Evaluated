@@ -1,0 +1,11 @@
+{
+  "task_id": "same_symptom",
+  "scenario": "same_symptom",
+  "phase": "invalid_response",
+  "expected": "insufficient_evidence",
+  "empty_runbook": false,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "version_group": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "run_id": "v1-same_symptom-01"
+}

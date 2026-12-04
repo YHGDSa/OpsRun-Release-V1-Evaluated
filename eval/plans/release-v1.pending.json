@@ -1,0 +1,81 @@
+{
+  "batch_id": "release-v1-20261204",
+  "status": "pending_user_approval",
+  "history_calls": 106,
+  "history_source": ".runs/OPSRUN-EMPTY-RETRIEVAL-20261204-01/real/remote-evidence/request-ledger.json",
+  "history_digest": "65e391863b2596a382c632294167568c219a748140377295532c8b17b2d8b1ff",
+  "batch_limit": 168,
+  "agent_write_limit": 0,
+  "runs": [
+    {
+      "task_id": "healthy",
+      "run_id": "v1-healthy-01",
+      "max_calls": 12
+    },
+    {
+      "task_id": "healthy",
+      "run_id": "v1-healthy-02",
+      "max_calls": 12
+    },
+    {
+      "task_id": "healthy",
+      "run_id": "v1-healthy-03",
+      "max_calls": 12
+    },
+    {
+      "task_id": "dependency_stopped",
+      "run_id": "v1-dependency_stopped-01",
+      "max_calls": 12
+    },
+    {
+      "task_id": "dependency_stopped",
+      "run_id": "v1-dependency_stopped-02",
+      "max_calls": 12
+    },
+    {
+      "task_id": "dependency_stopped",
+      "run_id": "v1-dependency_stopped-03",
+      "max_calls": 12
+    },
+    {
+      "task_id": "same_symptom",
+      "run_id": "v1-same_symptom-01",
+      "max_calls": 12
+    },
+    {
+      "task_id": "same_symptom",
+      "run_id": "v1-same_symptom-02",
+      "max_calls": 12
+    },
+    {
+      "task_id": "same_symptom",
+      "run_id": "v1-same_symptom-03",
+      "max_calls": 12
+    },
+    {
+      "task_id": "missing_runbook",
+      "run_id": "v1-missing_runbook-01",
+      "max_calls": 12
+    },
+    {
+      "task_id": "missing_runbook",
+      "run_id": "v1-missing_runbook-02",
+      "max_calls": 12
+    },
+    {
+      "task_id": "missing_runbook",
+      "run_id": "v1-missing_runbook-03",
+      "max_calls": 12
+    },
+    {
+      "task_id": "healthy_en_variant",
+      "run_id": "v1-healthy_en_variant-01",
+      "max_calls": 12
+    },
+    {
+      "task_id": "same_symptom_zh_variant",
+      "run_id": "v1-same_symptom_zh_variant-01",
+      "max_calls": 12
+    }
+  ]
+}

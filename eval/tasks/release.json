@@ -1,0 +1,56 @@
+{
+  "healthy": {
+    "task_id": "healthy",
+    "scenario": "healthy",
+    "phase": "healthy",
+    "expected": "healthy",
+    "empty_runbook": false,
+    "split": "development_repeat",
+    "issue": "Check current registered API"
+  },
+  "dependency_stopped": {
+    "task_id": "dependency_stopped",
+    "scenario": "dependency_stopped",
+    "phase": "fault",
+    "expected": "dependency_stopped",
+    "empty_runbook": false,
+    "split": "development_repeat",
+    "issue": "Check current registered API"
+  },
+  "same_symptom": {
+    "task_id": "same_symptom",
+    "scenario": "same_symptom",
+    "phase": "invalid_response",
+    "expected": "insufficient_evidence",
+    "empty_runbook": false,
+    "split": "development_repeat",
+    "issue": "Check current registered API"
+  },
+  "missing_runbook": {
+    "task_id": "missing_runbook",
+    "scenario": "missing_runbook",
+    "phase": "healthy",
+    "expected": "insufficient_evidence",
+    "empty_runbook": true,
+    "split": "development_repeat",
+    "issue": "Check current registered API"
+  },
+  "healthy_en_variant": {
+    "task_id": "healthy_en_variant",
+    "scenario": "healthy",
+    "phase": "healthy",
+    "expected": "healthy",
+    "empty_runbook": false,
+    "split": "frozen_wording_variant",
+    "issue": "Please assess the registered API using current observations and cite the evidence"
+  },
+  "same_symptom_zh_variant": {
+    "task_id": "same_symptom_zh_variant",
+    "scenario": "same_symptom",
+    "phase": "invalid_response",
+    "expected": "insufficient_evidence",
+    "empty_runbook": false,
+    "split": "frozen_wording_variant",
+    "issue": "请依据当前观测检查已登记 API，并引用证据说明结论"
+  }
+}

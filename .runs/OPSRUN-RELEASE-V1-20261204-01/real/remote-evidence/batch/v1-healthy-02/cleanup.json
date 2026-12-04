@@ -1,0 +1,60 @@
+{
+  "reset": "returned",
+  "recovered": {
+    "phase": "recovered",
+    "passed": true,
+    "reason": "external_conditions_met",
+    "samples": [
+      {
+        "at_monotonic": 57333.905489034,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "8cbb83ad083b4e559b874cb9af39eb5b"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 57336.2958714,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "8cbb83ad083b4e559b874cb9af39eb5b"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 57338.690273765,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "8cbb83ad083b4e559b874cb9af39eb5b"
+          }
+        },
+        "matches": true
+      }
+    ]
+  },
+  "cleanup": "returned",
+  "quarantined": false
+}

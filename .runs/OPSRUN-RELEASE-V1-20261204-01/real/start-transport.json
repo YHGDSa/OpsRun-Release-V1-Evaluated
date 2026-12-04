@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "{\"launched\": true, \"pid\": 488465, \"remote\": \"/home/siencloud/opsrun-fixture-r2-v01/.runs/OPSRUN-RELEASE-V1-20261204-01\", \"snapshot_bundle\": \"8a6be057ad678b4dc979ee42384a546c0013f798ef1a0f5db59ff5fe974a34f8\"}\n",
+  "stderr": ""
+}

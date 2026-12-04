@@ -1,0 +1,46 @@
+{
+  "phase": "fault",
+  "passed": true,
+  "reason": "external_conditions_met",
+  "samples": [
+    {
+      "at_monotonic": 57483.483054736,
+      "running": {
+        "api": true,
+        "dependency": false
+      },
+      "status": 503,
+      "body": {
+        "error": "dependency_unavailable"
+      },
+      "connection_error_log": true,
+      "matches": true
+    },
+    {
+      "at_monotonic": 57485.963359879,
+      "running": {
+        "api": true,
+        "dependency": false
+      },
+      "status": 503,
+      "body": {
+        "error": "dependency_unavailable"
+      },
+      "connection_error_log": true,
+      "matches": true
+    },
+    {
+      "at_monotonic": 57488.354153724,
+      "running": {
+        "api": true,
+        "dependency": false
+      },
+      "status": 503,
+      "body": {
+        "error": "dependency_unavailable"
+      },
+      "connection_error_log": true,
+      "matches": true
+    }
+  ]
+}

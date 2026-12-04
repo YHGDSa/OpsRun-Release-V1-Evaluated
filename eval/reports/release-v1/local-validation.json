@@ -1,0 +1,16 @@
+{
+  "tests": 103,
+  "result": "OK",
+  "elapsed_s": 15.5,
+  "python": "3.11.9",
+  "pip_check": "No broken requirements found.",
+  "real_model_calls": 0,
+  "ssh_calls": 0,
+  "agent_write_dispatches": 0,
+  "variants_executed": false,
+  "full_log": ".runs/release-local/unittest-final.log",
+  "full_log_sha256": "e28f67a7ba564675815656626a99bc0f2c4e931a9c2245ee611b3a87f0f45b52",
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "temp_directory": "workspace .runs/release-local/tmp",
+  "note": "Injected Docker/HTTP/model only. LangChain dependency emits pending-deprecation warning; no checkpointer is configured."
+}

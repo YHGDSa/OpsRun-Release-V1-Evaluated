@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 25, in <module>\n  File \"/home/siencloud/opsrun-fixture-r2-v01/.runs/OPSRUN-RELEASE-V1-20261204-01/snapshot/eval/release.py\", line 10, in <module>\n    from eval.boundary_runner import save\n  File \"/home/siencloud/opsrun-fixture-r2-v01/.runs/OPSRUN-RELEASE-V1-20261204-01/snapshot/eval/boundary_runner.py\", line 11, in <module>\n    from opsrun.model_graph import run_model\n  File \"/home/siencloud/opsrun-fixture-r2-v01/.runs/OPSRUN-RELEASE-V1-20261204-01/snapshot/opsrun/model_graph.py\", line 6, in <module>\n    from langgraph.graph import StateGraph, START, END\nModuleNotFoundError: No module named 'langgraph'\n"
+}

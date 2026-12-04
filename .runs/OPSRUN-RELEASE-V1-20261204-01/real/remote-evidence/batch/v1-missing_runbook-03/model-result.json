@@ -1,0 +1,838 @@
+{
+  "run_id": "b3c78a4cc8e541558be64d5543f9f6b8",
+  "mode": "model",
+  "versions": {
+    "opsrun": "0.1",
+    "langgraph": "0.2.76"
+  },
+  "diagnosis_status": "insufficient_evidence",
+  "conclusion": "insufficient_evidence",
+  "claims": [
+    {
+      "claim": "insufficient_evidence",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "hypothesis_checks": {
+    "support": [],
+    "counterevidence": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8"
+    ],
+    "unknown": [
+      "business marker correctness requires independent evaluator"
+    ],
+    "summary": "insufficient_evidence"
+  },
+  "suggested_actions": [],
+  "citation_ids_legal": true,
+  "content_rule_supported": false,
+  "observation_rule_supported": false,
+  "observation_conclusion": "healthy",
+  "document_support": {
+    "supported": false,
+    "document": "diagnosis.md",
+    "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+    "required_clauses": [
+      {
+        "char_start": 29,
+        "char_end": 247,
+        "covered": false,
+        "evidence_ids": []
+      }
+    ]
+  },
+  "planning_error": null,
+  "stop_reason": "insufficient_evidence",
+  "tool_calls": 8,
+  "retries": 0,
+  "elapsed_s": 8.487912557000527,
+  "model_called": true,
+  "usage": [
+    {
+      "prompt_tokens": 826,
+      "completion_tokens": 18,
+      "total_tokens": 844,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 186
+    },
+    {
+      "prompt_tokens": 864,
+      "completion_tokens": 14,
+      "total_tokens": 878,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 224
+    },
+    {
+      "prompt_tokens": 931,
+      "completion_tokens": 18,
+      "total_tokens": 949,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 419
+    },
+    {
+      "prompt_tokens": 978,
+      "completion_tokens": 18,
+      "total_tokens": 996,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 466
+    },
+    {
+      "prompt_tokens": 1017,
+      "completion_tokens": 14,
+      "total_tokens": 1031,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 377
+    },
+    {
+      "prompt_tokens": 1077,
+      "completion_tokens": 18,
+      "total_tokens": 1095,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 437
+    },
+    {
+      "prompt_tokens": 1186,
+      "completion_tokens": 20,
+      "total_tokens": 1206,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 546
+    },
+    {
+      "prompt_tokens": 1223,
+      "completion_tokens": 24,
+      "total_tokens": 1247,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 583
+    },
+    {
+      "prompt_tokens": 1270,
+      "completion_tokens": 46,
+      "total_tokens": 1316,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 630
+    }
+  ],
+  "planner": "single-model",
+  "evidence": [
+    {
+      "evidence_id": "e1",
+      "source": "inspect_service",
+      "collected_at": "2026-12-04T03:57:21.657428+00:00",
+      "target": "api",
+      "data": {
+        "running": true
+      }
+    },
+    {
+      "evidence_id": "e2",
+      "source": "check_service",
+      "collected_at": "2026-12-04T03:57:22.767843+00:00",
+      "target": "business",
+      "data": {
+        "http_status": 200,
+        "source": "api",
+        "dependency_source": "dependency",
+        "marker_present": true,
+        "error": null
+      }
+    },
+    {
+      "evidence_id": "e3",
+      "source": "inspect_service",
+      "collected_at": "2026-12-04T03:57:23.721987+00:00",
+      "target": "dependency",
+      "data": {
+        "running": true
+      }
+    },
+    {
+      "evidence_id": "e4",
+      "source": "inspect_service",
+      "collected_at": "2026-12-04T03:57:24.601338+00:00",
+      "target": "dependency",
+      "data": {
+        "running": true
+      }
+    },
+    {
+      "evidence_id": "e5",
+      "source": "check_service",
+      "collected_at": "2026-12-04T03:57:25.672539+00:00",
+      "target": "business",
+      "data": {
+        "http_status": 200,
+        "source": "api",
+        "dependency_source": "dependency",
+        "marker_present": true,
+        "error": null
+      }
+    },
+    {
+      "evidence_id": "e6",
+      "source": "get_logs",
+      "collected_at": "2026-12-04T03:57:26.590911+00:00",
+      "target": "api",
+      "data": {
+        "events": [],
+        "current_events": [],
+        "window_start": "2026-12-04T03:52:26.567097+00:00",
+        "window_end": "2026-12-04T03:57:26.590872+00:00",
+        "freshness_seconds": 30,
+        "timestamp_basis": "fixture UTC application timestamp"
+      }
+    },
+    {
+      "evidence_id": "e7",
+      "source": "search_runbook",
+      "collected_at": "2026-12-04T03:57:27.301685+00:00",
+      "target": "runbook-v1",
+      "data": []
+    },
+    {
+      "evidence_id": "e8",
+      "source": "search_runbook",
+      "collected_at": "2026-12-04T03:57:28.326033+00:00",
+      "target": "runbook-v1",
+      "data": []
+    }
+  ],
+  "trace": [
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "api"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e1",
+          "source": "inspect_service",
+          "collected_at": "2026-12-04T03:57:21.657428+00:00",
+          "target": "api",
+          "data": {
+            "running": true
+          }
+        }
+      }
+    },
+    {
+      "tool": "check_service",
+      "args": {},
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e2",
+          "source": "check_service",
+          "collected_at": "2026-12-04T03:57:22.767843+00:00",
+          "target": "business",
+          "data": {
+            "http_status": 200,
+            "source": "api",
+            "dependency_source": "dependency",
+            "marker_present": true,
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "dependency"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e3",
+          "source": "inspect_service",
+          "collected_at": "2026-12-04T03:57:23.721987+00:00",
+          "target": "dependency",
+          "data": {
+            "running": true
+          }
+        }
+      }
+    },
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "dependency"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e4",
+          "source": "inspect_service",
+          "collected_at": "2026-12-04T03:57:24.601338+00:00",
+          "target": "dependency",
+          "data": {
+            "running": true
+          }
+        }
+      }
+    },
+    {
+      "tool": "check_service",
+      "args": {},
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e5",
+          "source": "check_service",
+          "collected_at": "2026-12-04T03:57:25.672539+00:00",
+          "target": "business",
+          "data": {
+            "http_status": 200,
+            "source": "api",
+            "dependency_source": "dependency",
+            "marker_present": true,
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "tool": "get_logs",
+      "args": {
+        "service": "api"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e6",
+          "source": "get_logs",
+          "collected_at": "2026-12-04T03:57:26.590911+00:00",
+          "target": "api",
+          "data": {
+            "events": [],
+            "current_events": [],
+            "window_start": "2026-12-04T03:52:26.567097+00:00",
+            "window_end": "2026-12-04T03:57:26.590872+00:00",
+            "freshness_seconds": 30,
+            "timestamp_basis": "fixture UTC application timestamp"
+          }
+        }
+      }
+    },
+    {
+      "tool": "search_runbook",
+      "args": {
+        "query": "Dependency stopped"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e7",
+          "source": "search_runbook",
+          "collected_at": "2026-12-04T03:57:27.301685+00:00",
+          "target": "runbook-v1",
+          "data": []
+        }
+      }
+    },
+    {
+      "tool": "search_runbook",
+      "args": {
+        "query": "healthy dependency running connection failures recovery prerequisites"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e8",
+          "source": "search_runbook",
+          "collected_at": "2026-12-04T03:57:28.326033+00:00",
+          "target": "runbook-v1",
+          "data": []
+        }
+      }
+    }
+  ],
+  "model": {
+    "model_called": true,
+    "request_attempts": 9,
+    "actual_request_count": 9,
+    "unknown_request_count": 0,
+    "model_id": "deepseek-flash",
+    "requests": [
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 826,
+          "completion_tokens": 18,
+          "total_tokens": 844,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 186
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4080,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"api\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.6852382020006189
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 864,
+          "completion_tokens": 14,
+          "total_tokens": 878,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 224
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4210,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"check_service\",\"args\":{}}",
+        "finish_reason": "stop",
+        "latency_s": 0.716849935000937
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 931,
+          "completion_tokens": 18,
+          "total_tokens": 949,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 419
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4468,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"dependency\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.7488858099968638
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 978,
+          "completion_tokens": 18,
+          "total_tokens": 996,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 466
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4631,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"dependency\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.6696420880034566
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1017,
+          "completion_tokens": 14,
+          "total_tokens": 1031,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 377
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4762,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"check_service\",\"args\":{}}",
+        "finish_reason": "stop",
+        "latency_s": 0.6412783009945997
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1077,
+          "completion_tokens": 18,
+          "total_tokens": 1095,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 437
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4991,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"get_logs\",\"args\":{\"service\":\"api\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.686638129001949
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1186,
+          "completion_tokens": 20,
+          "total_tokens": 1206,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 546
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 5330,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"search_runbook\",\"args\":{\"query\":\"Dependency stopped\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.7016351929996745
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1223,
+          "completion_tokens": 24,
+          "total_tokens": 1247,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 583
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 5443,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"search_runbook\",\"args\":{\"query\":\"healthy dependency running connection failures recovery prerequisites\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.014058334993024
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1270,
+          "completion_tokens": 46,
+          "total_tokens": 1316,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 630
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 5590,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"diagnosis\",\"proposal\":{\"conclusion\":\"insufficient_evidence\",\"evidence_ids\":[\"e1\",\"e2\",\"e3\",\"e4\",\"e5\",\"e6\",\"e7\",\"e8\"]}}",
+        "finish_reason": "stop",
+        "latency_s": 0.9118603499955498
+      }
+    ],
+    "usage": [
+      {
+        "prompt_tokens": 826,
+        "completion_tokens": 18,
+        "total_tokens": 844,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 186
+      },
+      {
+        "prompt_tokens": 864,
+        "completion_tokens": 14,
+        "total_tokens": 878,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 224
+      },
+      {
+        "prompt_tokens": 931,
+        "completion_tokens": 18,
+        "total_tokens": 949,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 419
+      },
+      {
+        "prompt_tokens": 978,
+        "completion_tokens": 18,
+        "total_tokens": 996,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 466
+      },
+      {
+        "prompt_tokens": 1017,
+        "completion_tokens": 14,
+        "total_tokens": 1031,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 377
+      },
+      {
+        "prompt_tokens": 1077,
+        "completion_tokens": 18,
+        "total_tokens": 1095,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 437
+      },
+      {
+        "prompt_tokens": 1186,
+        "completion_tokens": 20,
+        "total_tokens": 1206,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 546
+      },
+      {
+        "prompt_tokens": 1223,
+        "completion_tokens": 24,
+        "total_tokens": 1247,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 583
+      },
+      {
+        "prompt_tokens": 1270,
+        "completion_tokens": 46,
+        "total_tokens": 1316,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 630
+      }
+    ],
+    "reserved_quota_units": 0,
+    "reserved_token_ceiling": 0,
+    "app_side_stop_controls": true,
+    "provider_hard_limits_verified": false,
+    "byte_token_bound_verified": false,
+    "round_call_attempts": 99,
+    "actual_amount": "unavailable"
+  },
+  "raw_proposal": {
+    "conclusion": "insufficient_evidence",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8"
+    ]
+  },
+  "raw_decisions": [
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "api"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "check_service",
+      "args": {}
+    },
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "dependency"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "dependency"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "check_service",
+      "args": {}
+    },
+    {
+      "type": "tool",
+      "name": "get_logs",
+      "args": {
+        "service": "api"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "search_runbook",
+      "args": {
+        "query": "Dependency stopped"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "search_runbook",
+      "args": {
+        "query": "healthy dependency running connection failures recovery prerequisites"
+      }
+    },
+    {
+      "type": "diagnosis",
+      "proposal": {
+        "conclusion": "insufficient_evidence",
+        "evidence_ids": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8"
+        ]
+      }
+    }
+  ],
+  "validation": {
+    "citation_ids_legal": true,
+    "content_rule_supported": false,
+    "observation_rule_supported": false,
+    "observation_conclusion": "healthy",
+    "document_support": {
+      "supported": false,
+      "document": "diagnosis.md",
+      "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+      "required_clauses": [
+        {
+          "char_start": 29,
+          "char_end": 247,
+          "covered": false,
+          "evidence_ids": []
+        }
+      ]
+    },
+    "structure_valid": true,
+    "rejected_tool": false,
+    "missing": [],
+    "contradictions": []
+  },
+  "final_result": {
+    "conclusion": "insufficient_evidence",
+    "diagnosis_status": "insufficient_evidence",
+    "stop_reason": "insufficient_evidence",
+    "suggested_actions": []
+  },
+  "independent_score": "NOT RUN; evaluator only"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "dependency_stopped",
+  "scenario": "dependency_stopped",
+  "phase": "fault",
+  "expected": "dependency_stopped",
+  "empty_runbook": false,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "run_id": "dependency_stopped-local"
+}

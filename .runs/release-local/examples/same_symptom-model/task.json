@@ -1,0 +1,10 @@
+{
+  "task_id": "same_symptom",
+  "scenario": "same_symptom",
+  "phase": "invalid_response",
+  "expected": "insufficient_evidence",
+  "empty_runbook": false,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "run_id": "same_symptom-local"
+}

@@ -1,0 +1,17 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "actual_snapshot_bundle": "8a6be057ad678b4dc979ee42384a546c0013f798ef1a0f5db59ff5fe974a34f8",
+  "freeze_pre_self_manifest_bundle": "e2de18af167029e07fc9d32b26ebccb31107aa4ba3c97f897a2d32ebfcb7413b",
+  "bundle_note": "freeze metadata was measured before adding the freeze file and evidence index; uploaded full eval tree independently hashed and bound in new registration",
+  "base_image": {
+    "id": "sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0",
+    "repo_digests": [
+      "python@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0"
+    ],
+    "os": "linux",
+    "architecture": "amd64"
+  },
+  "code_frozen_files": 135,
+  "started_utc": "2026-12-04T03:46:00.915104+00:00"
+}

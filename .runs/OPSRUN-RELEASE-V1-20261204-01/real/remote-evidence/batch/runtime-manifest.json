@@ -1,0 +1,38 @@
+{
+  "plan_digest": "108d619c3537d95878ed2f38df7f13111c9f1c76eede67cb8c0a6e58bef5533e",
+  "freeze_sha256": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "registration_sha256": "148535bf66976e3a48448952351936710cea2e7ee9514c29603d91888f138865",
+  "config": {
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "model": "deepseek-flash",
+    "api_key_file": "/home/siencloud/.config/opsrun/deepseek-api-key",
+    "authorized": true,
+    "synthetic_data_approved": true,
+    "app_side_stop_controls": true,
+    "provider_hard_limits_verified": false,
+    "byte_token_bound_verified": false,
+    "max_calls": 12,
+    "max_round_calls": 168,
+    "max_input_bytes": 16384,
+    "max_output_tokens": 512,
+    "timeout_s": 15,
+    "task_seconds": 90,
+    "max_total_tokens": 200000,
+    "max_quota_units": 24,
+    "per_request_quota_units": 1,
+    "posthoc_only": {
+      "round_token_reference": 200000,
+      "round_usd_reference": 1,
+      "peak_cache_miss_input_usd_per_million": 0.3,
+      "peak_output_usd_per_million": 1.2,
+      "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "not_a_bill_or_server_hard_limit": true
+    },
+    "authorization_source": "Pending centralized approval for release-v1; old allowances do not transfer"
+  },
+  "mode": "model",
+  "base_image_tag": "python:3.12.8-slim-bookworm",
+  "base_image_id": "sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0"
+}

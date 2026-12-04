@@ -1,0 +1,7 @@
+# Tag availability and resolved digest must be verified before remote execution.
+FROM python:3.12.8-slim-bookworm
+WORKDIR /app
+COPY dependency.py /app/dependency.py
+USER 10001:10001
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+CMD ["python", "-B", "/app/dependency.py"]

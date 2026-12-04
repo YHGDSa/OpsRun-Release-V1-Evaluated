@@ -1,0 +1,11 @@
+{
+  "task_id": "same_symptom_zh_variant",
+  "scenario": "same_symptom",
+  "phase": "invalid_response",
+  "expected": "insufficient_evidence",
+  "empty_runbook": false,
+  "split": "frozen_wording_variant",
+  "issue": "\u8bf7\u4f9d\u636e\u5f53\u524d\u89c2\u6d4b\u68c0\u67e5\u5df2\u767b\u8bb0 API\uff0c\u5e76\u5f15\u7528\u8bc1\u636e\u8bf4\u660e\u7ed3\u8bba",
+  "version_group": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "run_id": "v1-same_symptom_zh_variant-01"
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "path": ".runs/first-model-20261203/remote-evidence/fault-model-result.json",
+    "sha256": "cde1f81150002fbb5b2620886b00e357a36fe1abaf80c6e7008a0feca1821f2d"
+  },
+  {
+    "path": ".runs/first-model-20261203/remote-evidence/healthy-model-result.json",
+    "sha256": "19411356758197398dfbc60c62f23e5be08702ddc64bf0de9b8cfa343876c40a"
+  },
+  {
+    "path": ".runs/model-rerun-20261203-b699f81b44/remote-evidence/fault-model-result.json",
+    "sha256": "85b98b1fa3e82b240bfcf7f9d97aa27e6348d9a6ec939ee3801f39117208dd22"
+  },
+  {
+    "path": ".runs/model-rerun-20261203-b699f81b44/remote-evidence/healthy-model-result.json",
+    "sha256": "cab6a9d16762aa1414625cb4a5bfd2b2b02d516a0f4a1235d8086a697aca930e"
+  },
+  {
+    "path": ".runs/OPSRUN-APPROVED-REPAIR-20261203-01/real/final-evidence/fault-model-result.json",
+    "sha256": "c7f6a5cfeb5b993dba8f70982375ed3fbccc5bb6faeb2f18bf91ffe55468a8e8"
+  },
+  {
+    "path": ".runs/OPSRUN-APPROVED-REPAIR-20261203-01/real/final-evidence/healthy-model-result.json",
+    "sha256": "ae6a8103cf299f6277db4ae1d2947ed5c6d11a6d7acb0e70ffce8abbadbdb95b"
+  },
+  {
+    "path": ".runs/OPSRUN-APPROVED-REPAIR-20261203-01/real/remote-evidence/fault-model-result.json",
+    "sha256": "c7f6a5cfeb5b993dba8f70982375ed3fbccc5bb6faeb2f18bf91ffe55468a8e8"
+  },
+  {
+    "path": ".runs/OPSRUN-BOUNDARY-EVAL-20261203-01/real/remote-evidence/missing_runbook/model-result.json",
+    "sha256": "d0c93b917d9394702c6c05404bae8e548cd95202c8f0bc72dd663d9b5cbde20a"
+  },
+  {
+    "path": ".runs/OPSRUN-BOUNDARY-EVAL-20261203-01/real/remote-evidence/same_symptom/model-result.json",
+    "sha256": "169f727637b53b5cdbb8801023b4be2eedbbd27cf8071da89099410216dc4729"
+  },
+  {
+    "path": ".runs/OPSRUN-EMPTY-RETRIEVAL-20261204-01/real/remote-evidence/healthy/model-result.json",
+    "sha256": "2b3fb4c3ec39d023b6a48b4f62706b10c81be347affddb90ccd78f33ec37e6c6"
+  },
+  {
+    "path": ".runs/OPSRUN-EMPTY-RETRIEVAL-20261204-01/real/remote-evidence/missing_runbook/model-result.json",
+    "sha256": "f78f5716d4eca95c88ae31fa41c412e6df71db58bac02e4eae9bd3916680cee2"
+  },
+  {
+    "path": ".runs/OPSRUN-HEALTHY-20261203-01/remote-evidence/healthy-model-result.json",
+    "sha256": "75d0ef921bc2770c98b2ca6d984c1807f9c6888b4fc0cc4d4068a32994aa3cd9"
+  },
+  {
+    "path": ".runs/OPSRUN-NEXT-PHASE-20261203-01/remote-evidence/fault-1-model-result.json",
+    "sha256": "14b7cbc929ed09875f70691ad5631ec703aaf01fd04a335e66048ec319214da0"
+  },
+  {
+    "path": ".runs/OPSRUN-NEXT-PHASE-20261203-01/remote-evidence-v2/fault-1-model-result.json",
+    "sha256": "14b7cbc929ed09875f70691ad5631ec703aaf01fd04a335e66048ec319214da0"
+  },
+  {
+    "path": ".runs/OPSRUN-NEXT-PHASE-20261203-01/remote-evidence-v2/fault-2-v2-model-result.json",
+    "sha256": "29e3158ae382610561e929b4212e4bbad28b9077656a3f73fef29909cc8cd710"
+  },
+  {
+    "path": ".runs/OPSRUN-NEXT-PHASE-20261203-01/remote-evidence-v2/healthy-v2-model-result.json",
+    "sha256": "52ed6e01d34a6934531118acc0335c00bfb38eec7347c2da80c51f5efaaff365"
+  }
+]

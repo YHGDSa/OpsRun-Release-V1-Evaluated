@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "task_id": "healthy",
+  "run_id": "healthy-local-rules",
+  "version_group": "local-injected",
+  "fixture_run_id": "31e62b4535284e47afa16251f63260d5",
+  "mode": "rules",
+  "split": "development_repeat",
+  "scenario": "healthy",
+  "expected": "healthy",
+  "error": null,
+  "environment_pre": true,
+  "environment_post": true,
+  "cleanup": {
+    "reset": "returned",
+    "recovered": {
+      "phase": "recovered",
+      "passed": true,
+      "reason": "external_conditions_met",
+      "samples": [
+        {
+          "at_monotonic": 20.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "79676d8462eb4097a83026816ae7b484"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 22.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "79676d8462eb4097a83026816ae7b484"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 24.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "79676d8462eb4097a83026816ae7b484"
+            }
+          },
+          "matches": true
+        }
+      ]
+    },
+    "cleanup": "returned",
+    "quarantined": false
+  },
+  "agent_writes": 0,
+  "repair_requests": 0,
+  "model_requests": 0,
+  "raw_proposal": {
+    "conclusion": "healthy",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "stop_reason": "completed",
+  "usage": "unavailable",
+  "elapsed_s": 0.01599999999598367,
+  "passed": true,
+  "category": "healthy"
+}

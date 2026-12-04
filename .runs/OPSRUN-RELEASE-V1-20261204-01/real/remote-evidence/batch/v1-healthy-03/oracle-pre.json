@@ -1,0 +1,55 @@
+{
+  "phase": "healthy",
+  "passed": true,
+  "reason": "external_conditions_met",
+  "samples": [
+    {
+      "at_monotonic": 57358.570039268,
+      "running": {
+        "api": true,
+        "dependency": true
+      },
+      "status": 200,
+      "body": {
+        "source": "api",
+        "dependency": {
+          "source": "dependency",
+          "marker": "d48b165213594009addd240626da3965"
+        }
+      },
+      "matches": true
+    },
+    {
+      "at_monotonic": 57360.973400609,
+      "running": {
+        "api": true,
+        "dependency": true
+      },
+      "status": 200,
+      "body": {
+        "source": "api",
+        "dependency": {
+          "source": "dependency",
+          "marker": "d48b165213594009addd240626da3965"
+        }
+      },
+      "matches": true
+    },
+    {
+      "at_monotonic": 57363.37588491,
+      "running": {
+        "api": true,
+        "dependency": true
+      },
+      "status": 200,
+      "body": {
+        "source": "api",
+        "dependency": {
+          "source": "dependency",
+          "marker": "d48b165213594009addd240626da3965"
+        }
+      },
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "source": "search_runbook",
+    "returned": [],
+    "method": "evaluator-controlled empty retrieval"
+  },
+  {
+    "source": "search_runbook",
+    "returned": [],
+    "method": "evaluator-controlled empty retrieval"
+  }
+]

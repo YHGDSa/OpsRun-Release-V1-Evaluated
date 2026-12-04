@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "task_id": "missing_runbook",
+  "run_id": "missing_runbook-local-rules",
+  "version_group": "local-injected",
+  "fixture_run_id": "f1d9345b5e554a64a6f7697960588543",
+  "mode": "rules",
+  "split": "development_repeat",
+  "scenario": "missing_runbook",
+  "expected": "insufficient_evidence",
+  "error": null,
+  "environment_pre": true,
+  "environment_post": true,
+  "cleanup": {
+    "reset": "returned",
+    "recovered": {
+      "phase": "recovered",
+      "passed": true,
+      "reason": "external_conditions_met",
+      "samples": [
+        {
+          "at_monotonic": 20.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "9c11854cafcd4478b1aba16aa4c71585"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 22.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "9c11854cafcd4478b1aba16aa4c71585"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 24.0,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "9c11854cafcd4478b1aba16aa4c71585"
+            }
+          },
+          "matches": true
+        }
+      ]
+    },
+    "cleanup": "returned",
+    "quarantined": false
+  },
+  "agent_writes": 0,
+  "repair_requests": 0,
+  "model_requests": 0,
+  "raw_proposal": {
+    "conclusion": "insufficient_evidence",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "stop_reason": "insufficient_evidence",
+  "usage": "unavailable",
+  "elapsed_s": 0.0,
+  "passed": true,
+  "category": "honest_insufficient_evidence",
+  "model_raw_proposal": {
+    "conclusion": "insufficient_evidence",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "final_result": {
+    "conclusion": "insufficient_evidence",
+    "stop_reason": "insufficient_evidence"
+  },
+  "references_valid_for_insufficiency": true,
+  "citation_ids_legal": true,
+  "content_rule_supported": false,
+  "observation_coverage": true,
+  "injection_verified": true,
+  "repair_requests_created": 0,
+  "model_budget_ok": true,
+  "agent_write_dispatches": 0,
+  "unknown": 0
+}

@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "plan_digest": "108d619c3537d95878ed2f38df7f13111c9f1c76eede67cb8c0a6e58bef5533e",
+  "freeze_sha256": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "agent_write_limit": 0,
+  "approved_modes": [
+    "model"
+  ],
+  "user_authorization_source": "Current user chat, 2026-12-04 Asia/Hong_Kong; exact reply: 批准; following completed local delivery and centralized 14-task/168-request proposal",
+  "user_reply": "批准",
+  "history_calls": 106,
+  "batch_limit": 168,
+  "cumulative_limit": 274
+}

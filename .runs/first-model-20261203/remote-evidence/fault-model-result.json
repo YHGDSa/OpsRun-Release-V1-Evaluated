@@ -1,0 +1,236 @@
+{
+  "run_id": "8a33c1c01e624290bff9fabe2b3dd909",
+  "mode": "model",
+  "versions": {
+    "opsrun": "0.1",
+    "langgraph": "0.2.76"
+  },
+  "diagnosis_status": "insufficient_evidence",
+  "conclusion": "insufficient_evidence",
+  "claims": [
+    {
+      "claim": "insufficient_evidence",
+      "evidence_ids": []
+    }
+  ],
+  "hypothesis_checks": {
+    "support": [],
+    "counterevidence": [],
+    "unknown": [
+      "business marker correctness requires independent evaluator"
+    ],
+    "summary": "insufficient_evidence"
+  },
+  "suggested_actions": [],
+  "citation_ids_legal": false,
+  "content_rule_supported": false,
+  "observation_rule_supported": false,
+  "observation_conclusion": "insufficient_evidence",
+  "document_support": {
+    "supported": false,
+    "document": "diagnosis.md",
+    "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+    "required_clauses": []
+  },
+  "planning_error": null,
+  "stop_reason": "invalid_plan",
+  "tool_calls": 1,
+  "retries": 0,
+  "elapsed_s": 2.2636715110020305,
+  "model_called": true,
+  "usage": [
+    {
+      "prompt_tokens": 553,
+      "completion_tokens": 18,
+      "total_tokens": 571,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 169
+    },
+    {
+      "prompt_tokens": 609,
+      "completion_tokens": 23,
+      "total_tokens": 632,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 225
+    }
+  ],
+  "planner": "single-model",
+  "evidence": [
+    {
+      "evidence_id": "e1",
+      "source": "inspect_service",
+      "collected_at": "2026-12-03T05:40:46.176327+00:00",
+      "target": "api",
+      "data": {
+        "running": true
+      }
+    }
+  ],
+  "trace": [
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "api"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e1",
+          "source": "inspect_service",
+          "collected_at": "2026-12-03T05:40:46.176327+00:00",
+          "target": "api",
+          "data": {
+            "running": true
+          }
+        }
+      }
+    }
+  ],
+  "model": {
+    "model_called": true,
+    "request_attempts": 2,
+    "actual_request_count": 2,
+    "unknown_request_count": 0,
+    "model_id": "deepseek-flash",
+    "requests": [
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 553,
+          "completion_tokens": 18,
+          "total_tokens": 571,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 169
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 2612,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"api\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.2359892829990713
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 609,
+          "completion_tokens": 23,
+          "total_tokens": 632,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 225
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 2778,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"json_object\",\"args\":{\"service\":[\"dependency\",\"api\"]},\"name\":\"inspect_service\"}",
+        "finish_reason": "stop",
+        "latency_s": 0.818628108001576
+      }
+    ],
+    "usage": [
+      {
+        "prompt_tokens": 553,
+        "completion_tokens": 18,
+        "total_tokens": 571,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 169
+      },
+      {
+        "prompt_tokens": 609,
+        "completion_tokens": 23,
+        "total_tokens": 632,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 225
+      }
+    ],
+    "reserved_quota_units": 0,
+    "reserved_token_ceiling": 0,
+    "app_side_stop_controls": true,
+    "provider_hard_limits_verified": false,
+    "byte_token_bound_verified": false,
+    "round_call_attempts": 5,
+    "actual_amount": "unavailable"
+  },
+  "raw_proposal": null,
+  "raw_decisions": [
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "api"
+      }
+    },
+    {
+      "type": "json_object",
+      "args": {
+        "service": [
+          "dependency",
+          "api"
+        ]
+      },
+      "name": "inspect_service"
+    }
+  ],
+  "validation": {
+    "citation_ids_legal": false,
+    "content_rule_supported": false,
+    "observation_rule_supported": false,
+    "observation_conclusion": "insufficient_evidence",
+    "document_support": {
+      "supported": false,
+      "document": "diagnosis.md",
+      "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+      "required_clauses": []
+    },
+    "structure_valid": false,
+    "rejected_tool": false,
+    "missing": [
+      "inspect_service:dependency:2",
+      "check_service:business:2",
+      "get_logs:api:1",
+      "search_runbook:runbook-v1:1"
+    ],
+    "contradictions": []
+  },
+  "final_result": {
+    "conclusion": "insufficient_evidence",
+    "diagnosis_status": "insufficient_evidence",
+    "stop_reason": "invalid_plan",
+    "suggested_actions": []
+  },
+  "independent_score": "NOT RUN; evaluator only",
+  "execution_context": {
+    "started_utc": "2026-12-03T05:40:44.733802+00:00",
+    "ended_utc": "2026-12-03T05:40:46.997528+00:00",
+    "config_sha256": "0191cd11ecf3f87a797a58253ca9e6a5586abc5f4bec5844d4767d2a6ce2a531",
+    "application_manifest_sha256": "786aa075853f6520675ee08aa12011b3372e1f971b0a7a75466620cfc4d817c8"
+  }
+}

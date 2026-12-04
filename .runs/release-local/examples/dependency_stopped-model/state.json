@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.1",
+  "registration_sha256": "d40052f3dc38e42dfbd9cb0fc345e9eead8122e7a5d3a0edc6879b1c02783d4d",
+  "run_id": "ac703ef5c205449faaebbcdcb94b6c6b",
+  "marker": "1ec59ee275b441cba2e593c1ed0160a3",
+  "status": "cleaned",
+  "containers": {
+    "api": {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "dependency": {
+      "id": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  },
+  "images": {
+    "api": "api-image",
+    "dependency": "dep-image"
+  },
+  "network_id": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+  "events": [
+    {
+      "action": "build",
+      "target": "opsrun-r2-fixture-v01",
+      "status": "returned"
+    },
+    {
+      "action": "create",
+      "target": "opsrun-r2-fixture-v01",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "returned"
+    },
+    {
+      "action": "start",
+      "target": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "returned"
+    },
+    {
+      "action": "stop",
+      "target": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "returned"
+    },
+    {
+      "action": "remove_container",
+      "target": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "returned"
+    },
+    {
+      "action": "remove_container",
+      "target": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "status": "returned"
+    },
+    {
+      "action": "remove_network",
+      "target": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+      "status": "returned"
+    }
+  ],
+  "primary_error": null,
+  "cleanup_error": null,
+  "quarantined": false,
+  "last_check": {
+    "phase": "recovered",
+    "passed": true,
+    "reason": "external_conditions_met",
+    "samples": [
+      {
+        "at_monotonic": 20.0,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1ec59ee275b441cba2e593c1ed0160a3"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 22.0,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1ec59ee275b441cba2e593c1ed0160a3"
+          }
+        },
+        "matches": true
+      },
+      {
+        "at_monotonic": 24.0,
+        "running": {
+          "api": true,
+          "dependency": true
+        },
+        "status": 200,
+        "body": {
+          "source": "api",
+          "dependency": {
+            "source": "dependency",
+            "marker": "1ec59ee275b441cba2e593c1ed0160a3"
+          }
+        },
+        "matches": true
+      }
+    ]
+  }
+}

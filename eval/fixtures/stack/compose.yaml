@@ -1,0 +1,47 @@
+name: opsrun-r2-fixture-v01
+x-labels: &labels
+  io.opsrun.owner: fixture-v0.1
+  io.opsrun.sandbox: opsrun-r2-dev-v01
+  io.opsrun.run: ${OPSRUN_RUN:?fixture run required}
+x-service: &service
+  pull_policy: never
+  restart: "no"
+  user: "10001:10001"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  cpus: 0.25
+  mem_limit: 128m
+  pids_limit: 64
+  stop_grace_period: 2s
+  networks: [isolated]
+  logging:
+    driver: json-file
+    options: {max-size: 1m, max-file: "1"}
+services:
+  api:
+    <<: *service
+    image: opsrun-r2-api:${OPSRUN_RUN:?fixture run required}
+    container_name: opsrun-r2-fixture-v01-api
+    labels:
+      <<: *labels
+      io.opsrun.service: api
+    ports: ["127.0.0.1:18765:8080"]
+  dependency:
+    <<: *service
+    tmpfs: ["/run/opsrun:rw,noexec,nosuid,size=1m,uid=10001,gid=10001,mode=0700"]
+    image: opsrun-r2-dependency:${OPSRUN_RUN:?fixture run required}
+    container_name: opsrun-r2-fixture-v01-dependency
+    labels:
+      <<: *labels
+      io.opsrun.service: dependency
+    environment:
+      OPSRUN_MARKER: ${OPSRUN_MARKER:?fresh marker required}
+networks:
+  isolated:
+    name: opsrun-r2-fixture-v01-isolated
+    # Docker 29 can silently omit published ports on internal-only bridges.
+    # This dedicated bridge supports the explicit loopback publication above.
+    # It isolates project membership, but does not enforce outbound isolation.
+    internal: false
+    labels: *labels

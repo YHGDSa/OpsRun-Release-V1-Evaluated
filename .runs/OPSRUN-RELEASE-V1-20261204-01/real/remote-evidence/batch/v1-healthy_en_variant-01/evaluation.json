@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "task_id": "healthy_en_variant",
+  "run_id": "v1-healthy_en_variant-01",
+  "version_group": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "fixture_run_id": "acb0834e467848f8916c383e6d0640e1",
+  "mode": "model",
+  "split": "frozen_wording_variant",
+  "scenario": "healthy",
+  "expected": "healthy",
+  "error": null,
+  "environment_pre": true,
+  "environment_post": true,
+  "cleanup": {
+    "reset": "returned",
+    "recovered": {
+      "phase": "recovered",
+      "passed": true,
+      "reason": "external_conditions_met",
+      "samples": [
+        {
+          "at_monotonic": 57991.974469947,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "7dcc1feb17094c9fab54371d3b233dad"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 57994.362107641,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "7dcc1feb17094c9fab54371d3b233dad"
+            }
+          },
+          "matches": true
+        },
+        {
+          "at_monotonic": 57996.765917737,
+          "running": {
+            "api": true,
+            "dependency": true
+          },
+          "status": 200,
+          "body": {
+            "source": "api",
+            "dependency": {
+              "source": "dependency",
+              "marker": "7dcc1feb17094c9fab54371d3b233dad"
+            }
+          },
+          "matches": true
+        }
+      ]
+    },
+    "cleanup": "returned",
+    "quarantined": false
+  },
+  "agent_writes": 0,
+  "repair_requests": 0,
+  "model_requests": 8,
+  "raw_proposal": {
+    "conclusion": "healthy",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ]
+  },
+  "stop_reason": "completed",
+  "usage": [
+    {
+      "prompt_tokens": 834,
+      "completion_tokens": 18,
+      "total_tokens": 852,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 834
+    },
+    {
+      "prompt_tokens": 872,
+      "completion_tokens": 18,
+      "total_tokens": 890,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 360
+    },
+    {
+      "prompt_tokens": 919,
+      "completion_tokens": 18,
+      "total_tokens": 937,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 407
+    },
+    {
+      "prompt_tokens": 958,
+      "completion_tokens": 14,
+      "total_tokens": 972,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 446
+    },
+    {
+      "prompt_tokens": 1025,
+      "completion_tokens": 14,
+      "total_tokens": 1039,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 513
+    },
+    {
+      "prompt_tokens": 1085,
+      "completion_tokens": 18,
+      "total_tokens": 1103,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 573
+    },
+    {
+      "prompt_tokens": 1194,
+      "completion_tokens": 22,
+      "total_tokens": 1216,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 682
+    },
+    {
+      "prompt_tokens": 1911,
+      "completion_tokens": 40,
+      "total_tokens": 1951,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1399
+    }
+  ],
+  "elapsed_s": 8.057862390000082,
+  "passed": true,
+  "category": "healthy"
+}

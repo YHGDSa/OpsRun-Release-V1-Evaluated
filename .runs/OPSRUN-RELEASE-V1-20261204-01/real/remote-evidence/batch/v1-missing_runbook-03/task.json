@@ -1,0 +1,11 @@
+{
+  "task_id": "missing_runbook",
+  "scenario": "missing_runbook",
+  "phase": "healthy",
+  "expected": "insufficient_evidence",
+  "empty_runbook": true,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "version_group": "2cfe835bcb6446ba7f9d411c095802f77b4a63f61c0221cbefd8f9f19e5c6372",
+  "run_id": "v1-missing_runbook-03"
+}

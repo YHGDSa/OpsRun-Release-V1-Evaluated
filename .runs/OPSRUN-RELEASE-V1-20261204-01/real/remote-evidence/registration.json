@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.1",
+  "approved": true,
+  "host": "siencloud-Jasper-Lake-Client-Platform",
+  "account": "siencloud",
+  "daemon_id": "221fbb7e-ce47-43f3-af6f-862d133dd9ca",
+  "sandbox": "opsrun-r2-dev-v01",
+  "project": "opsrun-r2-fixture-v01",
+  "network": "opsrun-r2-fixture-v01-isolated",
+  "port": 18765,
+  "bundle_sha256": "8a6be057ad678b4dc979ee42384a546c0013f798ef1a0f5db59ff5fe974a34f8",
+  "allowed_actions": [
+    "build",
+    "prepare",
+    "inject_fault",
+    "reset",
+    "cleanup",
+    "inject_response"
+  ],
+  "authorization": {
+    "source": "User authorization in current Codex chat, 2026-12-02 Asia/Hong_Kong",
+    "scope": "ROUND2_FIXTURE_HANDOFF section 4: one healthy and one fault integration round",
+    "directory": "/home/siencloud/opsrun-fixture-r2-v01",
+    "port_binding": "127.0.0.1:18765:8080",
+    "containers": [
+      "opsrun-r2-fixture-v01-api",
+      "opsrun-r2-fixture-v01-dependency"
+    ],
+    "per_container": {
+      "cpu": 0.25,
+      "memory_bytes": 134217728,
+      "pids": 64
+    },
+    "base_image": "python:3.12.8-slim-bookworm",
+    "retain_images_and_build_cache": true,
+    "allowed_setup": [
+      "create directory",
+      "upload essential eval source",
+      "pull specified base",
+      "compose config",
+      "verify"
+    ],
+    "excluded": [
+      "existing NAS services/resources",
+      "global prune",
+      "Docker permission changes",
+      "model calls"
+    ],
+    "stop_on": [
+      "resource collision",
+      "unknown write outcome",
+      "scope extension"
+    ],
+    "repair_scope": "User requested repair and verification of R3 issues, 2026-12-02; same two containers, project, port and quotas; dedicated bridge internal=false to support loopback publishing, no egress-isolation claim."
+  },
+  "release_batch": "OPSRUN-RELEASE-V1-20261204-01",
+  "release_authorization": {
+    "source": "Current user chat, 2026-12-04 Asia/Hong_Kong; exact reply: 批准; following completed local delivery and centralized 14-task/168-request proposal",
+    "tasks": 14,
+    "model_requests": 168,
+    "agent_writes": 0
+  }
+}

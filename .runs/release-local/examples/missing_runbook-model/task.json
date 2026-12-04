@@ -1,0 +1,10 @@
+{
+  "task_id": "missing_runbook",
+  "scenario": "missing_runbook",
+  "phase": "healthy",
+  "expected": "insufficient_evidence",
+  "empty_runbook": true,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "run_id": "missing_runbook-local"
+}

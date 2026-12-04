@@ -1,0 +1,10 @@
+{
+  "task_id": "healthy",
+  "scenario": "healthy",
+  "phase": "healthy",
+  "expected": "healthy",
+  "empty_runbook": false,
+  "split": "development_repeat",
+  "issue": "Check current registered API",
+  "run_id": "healthy-local"
+}

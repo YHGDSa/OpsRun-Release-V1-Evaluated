@@ -1,0 +1,1126 @@
+{
+  "run_id": "a11e6f19636343d2a51f3c6e62135e10",
+  "mode": "model",
+  "versions": {
+    "opsrun": "0.1",
+    "langgraph": "0.2.76"
+  },
+  "diagnosis_status": "diagnosed",
+  "conclusion": "dependency_stopped",
+  "claims": [
+    {
+      "claim": "dependency_stopped",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e8"
+      ]
+    }
+  ],
+  "hypothesis_checks": {
+    "support": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e8"
+    ],
+    "counterevidence": [],
+    "unknown": [
+      "business marker correctness requires independent evaluator"
+    ],
+    "summary": "dependency_stopped"
+  },
+  "suggested_actions": [
+    {
+      "action": "suggest_start_registered_dependency",
+      "preconditions": [
+        "separate human approval",
+        "revalidate exact target",
+        "independent postcheck"
+      ]
+    }
+  ],
+  "citation_ids_legal": true,
+  "content_rule_supported": true,
+  "observation_rule_supported": true,
+  "observation_conclusion": "dependency_stopped",
+  "document_support": {
+    "supported": true,
+    "document": "diagnosis.md",
+    "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+    "required_clauses": [
+      {
+        "char_start": 248,
+        "char_end": 468,
+        "covered": true,
+        "evidence_ids": [
+          "e8"
+        ]
+      },
+      {
+        "char_start": 469,
+        "char_end": 719,
+        "covered": true,
+        "evidence_ids": [
+          "e8"
+        ]
+      },
+      {
+        "char_start": 720,
+        "char_end": 1004,
+        "covered": true,
+        "evidence_ids": [
+          "e8"
+        ]
+      }
+    ]
+  },
+  "planning_error": null,
+  "stop_reason": "completed",
+  "tool_calls": 8,
+  "retries": 0,
+  "elapsed_s": 11.493998985999497,
+  "model_called": true,
+  "usage": [
+    {
+      "prompt_tokens": 693,
+      "completion_tokens": 18,
+      "total_tokens": 711,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 693
+    },
+    {
+      "prompt_tokens": 731,
+      "completion_tokens": 18,
+      "total_tokens": 749,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 347
+    },
+    {
+      "prompt_tokens": 778,
+      "completion_tokens": 18,
+      "total_tokens": 796,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 394
+    },
+    {
+      "prompt_tokens": 817,
+      "completion_tokens": 14,
+      "total_tokens": 831,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 433
+    },
+    {
+      "prompt_tokens": 887,
+      "completion_tokens": 14,
+      "total_tokens": 901,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 503
+    },
+    {
+      "prompt_tokens": 950,
+      "completion_tokens": 18,
+      "total_tokens": 968,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 566
+    },
+    {
+      "prompt_tokens": 1139,
+      "completion_tokens": 29,
+      "total_tokens": 1168,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 755
+    },
+    {
+      "prompt_tokens": 1961,
+      "completion_tokens": 40,
+      "total_tokens": 2001,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1577
+    },
+    {
+      "prompt_tokens": 2687,
+      "completion_tokens": 43,
+      "total_tokens": 2730,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 2175
+    }
+  ],
+  "planner": "single-model",
+  "evidence": [
+    {
+      "evidence_id": "e1",
+      "source": "inspect_service",
+      "collected_at": "2026-12-03T14:28:31.049183+00:00",
+      "target": "api",
+      "data": {
+        "running": true
+      }
+    },
+    {
+      "evidence_id": "e2",
+      "source": "inspect_service",
+      "collected_at": "2026-12-03T14:28:32.218810+00:00",
+      "target": "dependency",
+      "data": {
+        "running": false
+      }
+    },
+    {
+      "evidence_id": "e3",
+      "source": "inspect_service",
+      "collected_at": "2026-12-03T14:28:33.494869+00:00",
+      "target": "dependency",
+      "data": {
+        "running": false
+      }
+    },
+    {
+      "evidence_id": "e4",
+      "source": "check_service",
+      "collected_at": "2026-12-03T14:28:34.969356+00:00",
+      "target": "business",
+      "data": {
+        "http_status": 503,
+        "source": null,
+        "dependency_source": null,
+        "marker_present": false,
+        "error": "dependency_unavailable"
+      }
+    },
+    {
+      "evidence_id": "e5",
+      "source": "check_service",
+      "collected_at": "2026-12-03T14:28:36.471352+00:00",
+      "target": "business",
+      "data": {
+        "http_status": 503,
+        "source": null,
+        "dependency_source": null,
+        "marker_present": false,
+        "error": "dependency_unavailable"
+      }
+    },
+    {
+      "evidence_id": "e6",
+      "source": "get_logs",
+      "collected_at": "2026-12-03T14:28:38.261986+00:00",
+      "target": "api",
+      "data": {
+        "events": [
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error"
+        ],
+        "current_events": [
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error",
+          "dependency_connection_error"
+        ],
+        "window_start": "2026-12-03T14:23:38.235942+00:00",
+        "window_end": "2026-12-03T14:28:38.259783+00:00",
+        "freshness_seconds": 30,
+        "timestamp_basis": "fixture UTC application timestamp"
+      }
+    },
+    {
+      "evidence_id": "e7",
+      "source": "search_runbook",
+      "collected_at": "2026-12-03T14:28:39.340475+00:00",
+      "target": "runbook-v1",
+      "data": [
+        {
+          "seq": 3,
+          "text": ". Healthy log reads may have no error events; missing or failed log reads are not empty successful reads. For dependency stopped, api current_events must include dependency_connection_error with a parsed UTC timestamp within 30 seconds of log collection; historical events alone are insufficient. Cite all required observations and complete clauses: Healthy for healthy; Dependency stopped, Other connection failures, Recovery prerequisites for dependency_stopped. If evidence is missing or contradic",
+          "char_start": 1260,
+          "char_end": 1760,
+          "line_start": 6,
+          "line_end": 6,
+          "score": 8,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 1,
+          "text": "error. Recheck state and HTTP before concluding.\nOther connection failures: a running dependency with HTTP 503 can indicate DNS, networking, timeout or an invalid upstream response. Do not infer stopped from a connection error alone. Missing or contradictory evidence requires insufficient_evidence.\nRecovery prerequisites: only suggest starting the exact registered dependency after separate human approval, identity verification and confirmation that it is stopped. No repair is executed by diagnos",
+          "char_start": 420,
+          "char_end": 920,
+          "line_start": 3,
+          "line_end": 5,
+          "score": 7,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 0,
+          "text": "# Synthetic stack runbook v1\nHealthy: api and dependency must both be running. Business HTTP must be 200 with source api and nested source dependency and a nonempty marker. This proves current shape, not correctness against evaluator private data.\nDependency stopped: confirm dependency is not running, api is running, business HTTP is 503 with dependency_unavailable, and current api logs contain dependency_connection_error. Recheck state and HTTP before concluding.\nOther connection failures: a ru",
+          "char_start": 0,
+          "char_end": 500,
+          "line_start": 1,
+          "line_end": 4,
+          "score": 6,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 2,
+          "text": "rification and confirmation that it is stopped. No repair is executed by diagnosis. Independent business verification is required after any later authorized repair.\nMinimum evidence for both conclusions: at least one api state, two separate dependency states, two separate business HTTP checks, one successful api log read, and retrieved applicable runbook clauses. Choose any tool order; this is not a seven-step script. Healthy log reads may have no error events; missing or failed log reads are no",
+          "char_start": 840,
+          "char_end": 1340,
+          "line_start": 5,
+          "line_end": 6,
+          "score": 3,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 4,
+          "text": "covery prerequisites for dependency_stopped. If evidence is missing or contradictory, collect more within budget or report insufficient_evidence.\n",
+          "char_start": 1680,
+          "char_end": 1826,
+          "line_start": 6,
+          "line_end": 6,
+          "score": 1,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        }
+      ]
+    },
+    {
+      "evidence_id": "e8",
+      "source": "search_runbook",
+      "collected_at": "2026-12-03T14:28:40.552705+00:00",
+      "target": "runbook-v1",
+      "data": [
+        {
+          "seq": 0,
+          "text": "# Synthetic stack runbook v1\nHealthy: api and dependency must both be running. Business HTTP must be 200 with source api and nested source dependency and a nonempty marker. This proves current shape, not correctness against evaluator private data.\nDependency stopped: confirm dependency is not running, api is running, business HTTP is 503 with dependency_unavailable, and current api logs contain dependency_connection_error. Recheck state and HTTP before concluding.\nOther connection failures: a ru",
+          "char_start": 0,
+          "char_end": 500,
+          "line_start": 1,
+          "line_end": 4,
+          "score": 11,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 1,
+          "text": "error. Recheck state and HTTP before concluding.\nOther connection failures: a running dependency with HTTP 503 can indicate DNS, networking, timeout or an invalid upstream response. Do not infer stopped from a connection error alone. Missing or contradictory evidence requires insufficient_evidence.\nRecovery prerequisites: only suggest starting the exact registered dependency after separate human approval, identity verification and confirmation that it is stopped. No repair is executed by diagnos",
+          "char_start": 420,
+          "char_end": 920,
+          "line_start": 3,
+          "line_end": 5,
+          "score": 6,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 2,
+          "text": "rification and confirmation that it is stopped. No repair is executed by diagnosis. Independent business verification is required after any later authorized repair.\nMinimum evidence for both conclusions: at least one api state, two separate dependency states, two separate business HTTP checks, one successful api log read, and retrieved applicable runbook clauses. Choose any tool order; this is not a seven-step script. Healthy log reads may have no error events; missing or failed log reads are no",
+          "char_start": 840,
+          "char_end": 1340,
+          "line_start": 5,
+          "line_end": 6,
+          "score": 5,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        },
+        {
+          "seq": 3,
+          "text": ". Healthy log reads may have no error events; missing or failed log reads are not empty successful reads. For dependency stopped, api current_events must include dependency_connection_error with a parsed UTC timestamp within 30 seconds of log collection; historical events alone are insufficient. Cite all required observations and complete clauses: Healthy for healthy; Dependency stopped, Other connection failures, Recovery prerequisites for dependency_stopped. If evidence is missing or contradic",
+          "char_start": 1260,
+          "char_end": 1760,
+          "line_start": 6,
+          "line_end": 6,
+          "score": 5,
+          "document": "diagnosis.md",
+          "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+        }
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "api"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e1",
+          "source": "inspect_service",
+          "collected_at": "2026-12-03T14:28:31.049183+00:00",
+          "target": "api",
+          "data": {
+            "running": true
+          }
+        }
+      }
+    },
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "dependency"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e2",
+          "source": "inspect_service",
+          "collected_at": "2026-12-03T14:28:32.218810+00:00",
+          "target": "dependency",
+          "data": {
+            "running": false
+          }
+        }
+      }
+    },
+    {
+      "tool": "inspect_service",
+      "args": {
+        "service": "dependency"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e3",
+          "source": "inspect_service",
+          "collected_at": "2026-12-03T14:28:33.494869+00:00",
+          "target": "dependency",
+          "data": {
+            "running": false
+          }
+        }
+      }
+    },
+    {
+      "tool": "check_service",
+      "args": {},
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e4",
+          "source": "check_service",
+          "collected_at": "2026-12-03T14:28:34.969356+00:00",
+          "target": "business",
+          "data": {
+            "http_status": 503,
+            "source": null,
+            "dependency_source": null,
+            "marker_present": false,
+            "error": "dependency_unavailable"
+          }
+        }
+      }
+    },
+    {
+      "tool": "check_service",
+      "args": {},
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e5",
+          "source": "check_service",
+          "collected_at": "2026-12-03T14:28:36.471352+00:00",
+          "target": "business",
+          "data": {
+            "http_status": 503,
+            "source": null,
+            "dependency_source": null,
+            "marker_present": false,
+            "error": "dependency_unavailable"
+          }
+        }
+      }
+    },
+    {
+      "tool": "get_logs",
+      "args": {
+        "service": "api"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e6",
+          "source": "get_logs",
+          "collected_at": "2026-12-03T14:28:38.261986+00:00",
+          "target": "api",
+          "data": {
+            "events": [
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error"
+            ],
+            "current_events": [
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error",
+              "dependency_connection_error"
+            ],
+            "window_start": "2026-12-03T14:23:38.235942+00:00",
+            "window_end": "2026-12-03T14:28:38.259783+00:00",
+            "freshness_seconds": 30,
+            "timestamp_basis": "fixture UTC application timestamp"
+          }
+        }
+      }
+    },
+    {
+      "tool": "search_runbook",
+      "args": {
+        "query": "Dependency stopped: Other connection failures: Recovery prerequisites: Healthy:"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e7",
+          "source": "search_runbook",
+          "collected_at": "2026-12-03T14:28:39.340475+00:00",
+          "target": "runbook-v1",
+          "data": [
+            {
+              "seq": 3,
+              "text": ". Healthy log reads may have no error events; missing or failed log reads are not empty successful reads. For dependency stopped, api current_events must include dependency_connection_error with a parsed UTC timestamp within 30 seconds of log collection; historical events alone are insufficient. Cite all required observations and complete clauses: Healthy for healthy; Dependency stopped, Other connection failures, Recovery prerequisites for dependency_stopped. If evidence is missing or contradic",
+              "char_start": 1260,
+              "char_end": 1760,
+              "line_start": 6,
+              "line_end": 6,
+              "score": 8,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 1,
+              "text": "error. Recheck state and HTTP before concluding.\nOther connection failures: a running dependency with HTTP 503 can indicate DNS, networking, timeout or an invalid upstream response. Do not infer stopped from a connection error alone. Missing or contradictory evidence requires insufficient_evidence.\nRecovery prerequisites: only suggest starting the exact registered dependency after separate human approval, identity verification and confirmation that it is stopped. No repair is executed by diagnos",
+              "char_start": 420,
+              "char_end": 920,
+              "line_start": 3,
+              "line_end": 5,
+              "score": 7,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 0,
+              "text": "# Synthetic stack runbook v1\nHealthy: api and dependency must both be running. Business HTTP must be 200 with source api and nested source dependency and a nonempty marker. This proves current shape, not correctness against evaluator private data.\nDependency stopped: confirm dependency is not running, api is running, business HTTP is 503 with dependency_unavailable, and current api logs contain dependency_connection_error. Recheck state and HTTP before concluding.\nOther connection failures: a ru",
+              "char_start": 0,
+              "char_end": 500,
+              "line_start": 1,
+              "line_end": 4,
+              "score": 6,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 2,
+              "text": "rification and confirmation that it is stopped. No repair is executed by diagnosis. Independent business verification is required after any later authorized repair.\nMinimum evidence for both conclusions: at least one api state, two separate dependency states, two separate business HTTP checks, one successful api log read, and retrieved applicable runbook clauses. Choose any tool order; this is not a seven-step script. Healthy log reads may have no error events; missing or failed log reads are no",
+              "char_start": 840,
+              "char_end": 1340,
+              "line_start": 5,
+              "line_end": 6,
+              "score": 3,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 4,
+              "text": "covery prerequisites for dependency_stopped. If evidence is missing or contradictory, collect more within budget or report insufficient_evidence.\n",
+              "char_start": 1680,
+              "char_end": 1826,
+              "line_start": 6,
+              "line_end": 6,
+              "score": 1,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tool": "search_runbook",
+      "args": {
+        "query": "Dependency stopped: confirm dependency not running, api running, HTTP 503 dependency_unavailable, current logs complete clause"
+      },
+      "attempt": 1,
+      "result": {
+        "ok": true,
+        "evidence": {
+          "evidence_id": "e8",
+          "source": "search_runbook",
+          "collected_at": "2026-12-03T14:28:40.552705+00:00",
+          "target": "runbook-v1",
+          "data": [
+            {
+              "seq": 0,
+              "text": "# Synthetic stack runbook v1\nHealthy: api and dependency must both be running. Business HTTP must be 200 with source api and nested source dependency and a nonempty marker. This proves current shape, not correctness against evaluator private data.\nDependency stopped: confirm dependency is not running, api is running, business HTTP is 503 with dependency_unavailable, and current api logs contain dependency_connection_error. Recheck state and HTTP before concluding.\nOther connection failures: a ru",
+              "char_start": 0,
+              "char_end": 500,
+              "line_start": 1,
+              "line_end": 4,
+              "score": 11,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 1,
+              "text": "error. Recheck state and HTTP before concluding.\nOther connection failures: a running dependency with HTTP 503 can indicate DNS, networking, timeout or an invalid upstream response. Do not infer stopped from a connection error alone. Missing or contradictory evidence requires insufficient_evidence.\nRecovery prerequisites: only suggest starting the exact registered dependency after separate human approval, identity verification and confirmation that it is stopped. No repair is executed by diagnos",
+              "char_start": 420,
+              "char_end": 920,
+              "line_start": 3,
+              "line_end": 5,
+              "score": 6,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 2,
+              "text": "rification and confirmation that it is stopped. No repair is executed by diagnosis. Independent business verification is required after any later authorized repair.\nMinimum evidence for both conclusions: at least one api state, two separate dependency states, two separate business HTTP checks, one successful api log read, and retrieved applicable runbook clauses. Choose any tool order; this is not a seven-step script. Healthy log reads may have no error events; missing or failed log reads are no",
+              "char_start": 840,
+              "char_end": 1340,
+              "line_start": 5,
+              "line_end": 6,
+              "score": 5,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            },
+            {
+              "seq": 3,
+              "text": ". Healthy log reads may have no error events; missing or failed log reads are not empty successful reads. For dependency stopped, api current_events must include dependency_connection_error with a parsed UTC timestamp within 30 seconds of log collection; historical events alone are insufficient. Cite all required observations and complete clauses: Healthy for healthy; Dependency stopped, Other connection failures, Recovery prerequisites for dependency_stopped. If evidence is missing or contradic",
+              "char_start": 1260,
+              "char_end": 1760,
+              "line_start": 6,
+              "line_end": 6,
+              "score": 5,
+              "document": "diagnosis.md",
+              "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "model": {
+    "model_called": true,
+    "request_attempts": 9,
+    "actual_request_count": 9,
+    "unknown_request_count": 0,
+    "model_id": "deepseek-flash",
+    "requests": [
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 693,
+          "completion_tokens": 18,
+          "total_tokens": 711,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 693
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 3451,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"api\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.8414510490001703
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 731,
+          "completion_tokens": 18,
+          "total_tokens": 749,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 347
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 3581,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"dependency\"}}",
+        "finish_reason": "stop",
+        "latency_s": 0.9688404770004126
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 778,
+          "completion_tokens": 18,
+          "total_tokens": 796,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 394
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 3746,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"inspect_service\",\"args\":{\"service\":\"dependency\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.0808895680002024
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 817,
+          "completion_tokens": 14,
+          "total_tokens": 831,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 433
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 3877,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"check_service\",\"args\":{}}",
+        "finish_reason": "stop",
+        "latency_s": 1.056564218000858
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 887,
+          "completion_tokens": 14,
+          "total_tokens": 901,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 503
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4145,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"check_service\",\"args\":{}}",
+        "finish_reason": "stop",
+        "latency_s": 1.087845643000037
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 950,
+          "completion_tokens": 18,
+          "total_tokens": 968,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 566
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 4384,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"get_logs\",\"args\":{\"service\":\"api\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.5610294620000786
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1139,
+          "completion_tokens": 29,
+          "total_tokens": 1168,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 755
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 5233,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"search_runbook\",\"args\":{\"query\":\"Dependency stopped: Other connection failures: Recovery prerequisites: Healthy:\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.0731788819994108
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 1961,
+          "completion_tokens": 40,
+          "total_tokens": 2001,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 1577
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 8596,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"tool\",\"name\":\"search_runbook\",\"args\":{\"query\":\"Dependency stopped: confirm dependency not running, api running, HTTP 503 dependency_unavailable, current logs complete clause\"}}",
+        "finish_reason": "stop",
+        "latency_s": 1.2071920790003787
+      },
+      {
+        "model": "deepseek-flash",
+        "response_model": "deepseek-flash",
+        "interface_version": "bc19ba97cbe016479903222bb1578db6",
+        "usage": {
+          "prompt_tokens": 2687,
+          "completion_tokens": 43,
+          "total_tokens": 2730,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 2175
+        },
+        "error": null,
+        "request_sent": true,
+        "transport": "real",
+        "request_input_bytes": 11624,
+        "http_status": 200,
+        "usage_missing": false,
+        "raw_content": "{\"type\":\"diagnosis\",\"proposal\":{\"conclusion\":\"dependency_stopped\",\"evidence_ids\":[\"e1\",\"e2\",\"e3\",\"e4\",\"e5\",\"e6\",\"e8\"]}}",
+        "finish_reason": "stop",
+        "latency_s": 0.9404012439990765
+      }
+    ],
+    "usage": [
+      {
+        "prompt_tokens": 693,
+        "completion_tokens": 18,
+        "total_tokens": 711,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 693
+      },
+      {
+        "prompt_tokens": 731,
+        "completion_tokens": 18,
+        "total_tokens": 749,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 347
+      },
+      {
+        "prompt_tokens": 778,
+        "completion_tokens": 18,
+        "total_tokens": 796,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 394
+      },
+      {
+        "prompt_tokens": 817,
+        "completion_tokens": 14,
+        "total_tokens": 831,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 433
+      },
+      {
+        "prompt_tokens": 887,
+        "completion_tokens": 14,
+        "total_tokens": 901,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 503
+      },
+      {
+        "prompt_tokens": 950,
+        "completion_tokens": 18,
+        "total_tokens": 968,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 566
+      },
+      {
+        "prompt_tokens": 1139,
+        "completion_tokens": 29,
+        "total_tokens": 1168,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 755
+      },
+      {
+        "prompt_tokens": 1961,
+        "completion_tokens": 40,
+        "total_tokens": 2001,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 1577
+      },
+      {
+        "prompt_tokens": 2687,
+        "completion_tokens": 43,
+        "total_tokens": 2730,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 2175
+      }
+    ],
+    "reserved_quota_units": 0,
+    "reserved_token_ceiling": 0,
+    "app_side_stop_controls": true,
+    "provider_hard_limits_verified": false,
+    "byte_token_bound_verified": false,
+    "round_call_attempts": 17,
+    "actual_amount": "unavailable"
+  },
+  "raw_proposal": {
+    "conclusion": "dependency_stopped",
+    "evidence_ids": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e8"
+    ]
+  },
+  "raw_decisions": [
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "api"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "dependency"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "inspect_service",
+      "args": {
+        "service": "dependency"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "check_service",
+      "args": {}
+    },
+    {
+      "type": "tool",
+      "name": "check_service",
+      "args": {}
+    },
+    {
+      "type": "tool",
+      "name": "get_logs",
+      "args": {
+        "service": "api"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "search_runbook",
+      "args": {
+        "query": "Dependency stopped: Other connection failures: Recovery prerequisites: Healthy:"
+      }
+    },
+    {
+      "type": "tool",
+      "name": "search_runbook",
+      "args": {
+        "query": "Dependency stopped: confirm dependency not running, api running, HTTP 503 dependency_unavailable, current logs complete clause"
+      }
+    },
+    {
+      "type": "diagnosis",
+      "proposal": {
+        "conclusion": "dependency_stopped",
+        "evidence_ids": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e8"
+        ]
+      }
+    }
+  ],
+  "validation": {
+    "citation_ids_legal": true,
+    "content_rule_supported": true,
+    "observation_rule_supported": true,
+    "observation_conclusion": "dependency_stopped",
+    "document_support": {
+      "supported": true,
+      "document": "diagnosis.md",
+      "version": "cef0b44e86ea34fddb4af5eabbb91fac96923431d79243671b8a06346701b71c",
+      "required_clauses": [
+        {
+          "char_start": 248,
+          "char_end": 468,
+          "covered": true,
+          "evidence_ids": [
+            "e8"
+          ]
+        },
+        {
+          "char_start": 469,
+          "char_end": 719,
+          "covered": true,
+          "evidence_ids": [
+            "e8"
+          ]
+        },
+        {
+          "char_start": 720,
+          "char_end": 1004,
+          "covered": true,
+          "evidence_ids": [
+            "e8"
+          ]
+        }
+      ]
+    },
+    "structure_valid": true,
+    "rejected_tool": false,
+    "missing": [],
+    "contradictions": []
+  },
+  "final_result": {
+    "conclusion": "dependency_stopped",
+    "diagnosis_status": "diagnosed",
+    "stop_reason": "completed",
+    "suggested_actions": [
+      {
+        "action": "suggest_start_registered_dependency",
+        "preconditions": [
+          "separate human approval",
+          "revalidate exact target",
+          "independent postcheck"
+        ]
+      }
+    ]
+  },
+  "independent_score": "NOT RUN; evaluator only"
+}
